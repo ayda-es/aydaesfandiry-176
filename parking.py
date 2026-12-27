@@ -19,27 +19,27 @@ def parking_fee(hours):
 
     return fee
 
-
 def is_valid_code(code):
     """
-    Check parking code length.
+    Check parking code format.
     """
-    if len(code) < MIN_LEN:
+    if len(code) < MIN_LEN or len(code) > MAX_LEN:
         return False
 
-    if len(code) > MAX_LEN:
+    if not any(char.isalpha() for char in code):
         return False
 
+    if not any(char.isdigit() for char in code):
+        return False
     return True
 
-
 def member_discount(visits):
-    """
-    Calculate member discount.
-    """
     if visits >= 10:
         return 10
     elif visits >= 6:
         return 5
     else:
         return 0
+    
+
+

@@ -10,10 +10,12 @@ def test_paid_hours_176():
 def test_daily_cap_176():
     assert parking_fee(10) == 30
 
-def test_vaild_code_176():
-    assert is_valid_code("123456789") == True
 
-def test_invalid_code():
-    assert is_valid_code("123") == False
+def test_valid_code_176():
+    assert is_valid_code("ABC123456") is True
+
+
+def test_invalid_code_176():
+    assert is_valid_code("123") is False
 
 
