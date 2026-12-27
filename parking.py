@@ -24,11 +24,24 @@ def is_valid_code(code):
 def is_valid_code(code):
     if len(code) < MIN_LEN:
         return False
-
     if len(code) > MAX_LEN:
         return False
-
     if "-" in code:
         return False
-
     return True
+
+def member_discount(visits):
+    if visits >= 10:
+        return 10
+    elif visits >= 6:
+        return 5
+    else:
+        return 0
+    
+def member_discount(visits):
+    if visits >= 10:
+        return 10
+    elif visits >= 6:
+        return 5
+    else:
+        return 0
