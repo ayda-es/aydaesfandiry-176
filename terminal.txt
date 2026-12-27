@@ -1,0 +1,797 @@
+
+S7-10@SITE7-10 UCRT64 ~/Desktop
+$ git clone https://github.com/ayda-es/aydaesfandiry-176.git
+Cloning into 'aydaesfandiry-176'...
+warning: You appear to have cloned an empty repository.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop
+$ cd aydaesfandiry-176
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git config user.name "ayda"
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git config email.name "ayda.girl1383@gmail.com"
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ code.
+bash: code.: command not found
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ code .
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git add README.md
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git commit -m "Add README"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'S7-10@SITE7-10.(none)')
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git config --global user.name"ayda"
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git config --global user.email "ayda"
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git config --global user.email "ayda.girl1383@gmail.com"
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git config --global user.name "ayda"
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git commit -m "Add README"
+[main (root-commit) eedce1c] Add README
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 README.md
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git push
+info: please complete authentication in your browser...
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 216 bytes | 216.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/ayda-es/aydaesfandiry-176.git
+ * [new branch]      main -> main
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git switch main
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git switch -c feature/176-tests
+Switched to a new branch 'feature/176-tests'
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git branch
+* feature/176-tests
+  main
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ python -m pip install pytest
+Collecting pytest
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting colorama>=0.4 (from pytest)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting iniconfig>=2 (from pytest)
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Requirement already satisfied: packaging>=24 in C:\Users\S7-10\AppData\Local\Programs\Python\Python314\Lib\site-packages (from pytest) (26.2)
+Collecting pluggy<2,>=1.6 (from pytest)
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest)
+  Downloading pygments-2.21.1-py3-none-any.whl.metadata (2.5 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading pygments-2.21.1-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 1.4 MB/s  0:00:00
+Installing collected packages: pygments, pluggy, iniconfig, colorama, pytest
+Successfully installed colorama-0.4.6 iniconfig-2.3.1 pluggy-1.7.0 pygments-2.21.1 pytest-9.2.0
+
+[notice] A new release of pip is available: 26.1.2 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe 
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 0 items
+
+==================================================== no tests ran in 0.02s ===================================================== 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 1 item                                                                                                                 
+
+test_parking.py::test_free_hours_176 PASSED                                                                               [100%] 
+
+====================================================== 1 passed in 0.02s ======================================================= 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ python -m pytest
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 1 item                                                                                                                 
+
+test_parking.py .                                                                                                         [100%] 
+
+====================================================== 1 passed in 0.02s ======================================================= 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ python -m pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe 
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 1 item                                                                                                                 
+
+test_parking.py::test_free_hours_176 PASSED                                                                               [100%] 
+
+====================================================== 1 passed in 0.02s ======================================================= 
+
+
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ ====================================================== 1 passed in 0.02s =======================================================
+bash: ======================================================: command not found
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ from parking import parking_fee, is_valid_code
+bash: from: command not found
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ def test_free_hours_176():
+bash: syntax error near unexpected token `('
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$     assert parking_fee(2) == 0
+bash: syntax error near unexpected token `('
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ def test_valid_code_176():
+bash: syntax error near unexpected token `('
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$     assert is_valid_code("123456789") == True
+bash: syntax error near unexpected token `('
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ def test_invalid_code_176():
+bash: syntax error near unexpected token `('
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$     assert is_valid_code("12345678") == Falseq
+bash: syntax error near unexpected token `('
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ $ python -m pytest -v
+bash: $: command not found
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe 
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 5 items
+
+test_parking.py::test_free_hours_176 PASSED                                                                               [ 20%] 
+test_parking.py::test_paid_hours_176 FAILED                                                                               [ 40%]
+test_parking.py::test_daily_cap_176 PASSED                                                                                [ 60%] 
+test_parking.py::test_vaild_code_176 FAILED                                                                               [ 80%] 
+test_parking.py::test_invalid_code PASSED                                                                                 [100%] 
+
+=========================================================== FAILURES =========================================================== 
+_____________________________________________________ test_paid_hours_176 ______________________________________________________ 
+
+    def test_paid_hours_176():
+>       assert parking_fee(3) == 6
+E       assert None == 6
+E        +  where None = parking_fee(3)
+
+test_parking.py:8: AssertionError
+_____________________________________________________ test_vaild_code_176 ______________________________________________________ 
+
+    def test_vaild_code_176():
+>       assert is_valid_code("123456789") == True
+E       AssertionError: assert False == True
+E        +  where False = is_valid_code('123456789')
+
+test_parking.py:14: AssertionError
+=================================================== short test summary info ==================================================== 
+FAILED test_parking.py::test_paid_hours_176 - assert None == 6
+FAILED test_parking.py::test_vaild_code_176 - AssertionError: assert False == True
+================================================= 2 failed, 3 passed in 0.08s ================================================== 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 5 items
+
+test_parking.py::test_free_hours_176 PASSED                                                                               [ 20%] 
+test_parking.py::test_paid_hours_176 PASSED                                                                               [ 40%] 
+test_parking.py::test_daily_cap_176 PASSED                                                                                [ 60%] 
+test_parking.py::test_vaild_code_176 PASSED                                                                               [ 80%] 
+test_parking.py::test_invalid_code PASSED                                                                                 [100%] 
+
+====================================================== 5 passed in 0.02s ======================================================= 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git status
+On branch feature/176-tests
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        __pycache__/
+        parking.py
+        test_parking.py
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git add .
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git commit -m "Add parking tests 176"
+[feature/176-tests 915855b] Add parking tests 176
+ 4 files changed, 53 insertions(+)
+ create mode 100644 __pycache__/parking.cpython-314.pyc
+ create mode 100644 __pycache__/test_parking.cpython-314-pytest-9.2.0.pyc
+ create mode 100644 parking.py
+ create mode 100644 test_parking.py
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git push -u origin feature/176-tests
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (7/7), 2.59 KiB | 2.59 MiB/s, done.
+Total 7 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'feature/176-tests' on GitHub by visiting:
+remote:      https://github.com/ayda-es/aydaesfandiry-176/pull/new/feature/176-tests
+remote:
+To https://github.com/ayda-es/aydaesfandiry-176.git
+ * [new branch]      feature/176-tests -> feature/176-tests
+branch 'feature/176-tests' set up to track 'origin/feature/176-tests'.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe 
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 5 items / 1 error
+
+============================================================ ERRORS ============================================================
+______________________________________________ ERROR collecting test_discount.py _______________________________________________ 
+ImportError while importing test module 'C:\Users\S7-10\Desktop\aydaesfandiry-176\test_discount.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_discount.py:1: in <module>
+    from parking import member_discount
+E   ImportError: cannot import name 'member_discount' from 'parking' (C:\Users\S7-10\Desktop\aydaesfandiry-176\parking.py)       
+=================================================== short test summary info ==================================================== 
+ERROR test_discount.py
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+======================================================= 1 error in 0.10s ======================================================= 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe 
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 8 items
+
+test_discount.py::test_discount_5 PASSED                                                                                  [ 12%] 
+test_discount.py::test_discount_6 PASSED                                                                                  [ 25%] 
+test_discount.py::test_discount_10 PASSED                                                                                 [ 37%] 
+test_parking.py::test_free_hours_176 PASSED                                                                               [ 50%] 
+test_parking.py::test_paid_hours_176 PASSED                                                                               [ 62%] 
+test_parking.py::test_daily_cap_176 PASSED                                                                                [ 75%] 
+test_parking.py::test_vaild_code_176 PASSED                                                                               [ 87%] 
+test_parking.py::test_invalid_code PASSED                                                                                 [100%] 
+
+====================================================== 8 passed in 0.03s ======================================================= 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git add.
+git: 'add.' is not a git command. See 'git --help'.
+
+The most similar command is
+        add
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git add .
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git commit -m "Add member discount test"
+[feature/176-tests 53e6c11] Add member discount test
+ 4 files changed, 24 insertions(+), 3 deletions(-)
+ create mode 100644 __pycache__/test_discount.cpython-314-pytest-9.2.0.pyc
+ create mode 100644 test_discount.py
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git push
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (7/7), 1.90 KiB | 1.90 MiB/s, done.
+Total 7 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/ayda-es/aydaesfandiry-176.git
+   915855b..53e6c11  feature/176-tests -> feature/176-tests
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe 
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 8 items
+
+test_discount.py::test_discount_5 FAILED                                                                                  [ 12%]
+test_discount.py::test_discount_6 FAILED                                                                                  [ 25%] 
+test_discount.py::test_discount_10 FAILED                                                                                 [ 37%] 
+test_parking.py::test_free_hours_176 FAILED                                                                               [ 50%] 
+test_parking.py::test_paid_hours_176 FAILED                                                                               [ 62%]
+test_parking.py::test_daily_cap_176 FAILED                                                                                [ 75%] 
+test_parking.py::test_vaild_code_176 FAILED                                                                               [ 87%] 
+test_parking.py::test_invalid_code FAILED                                                                                 [100%] 
+
+=========================================================== FAILURES =========================================================== 
+_______________________________________________________ test_discount_5 ________________________________________________________ 
+
+    def test_discount_5():
+>       assert member_discount(5) == 0
+E       assert None == 0
+E        +  where None = member_discount(5)
+
+test_discount.py:4: AssertionError
+_______________________________________________________ test_discount_6 ________________________________________________________ 
+
+    def test_discount_6():
+>       assert member_discount(6) == 5
+E       assert None == 5
+E        +  where None = member_discount(6)
+
+test_discount.py:6: AssertionError
+_______________________________________________________ test_discount_10 _______________________________________________________ 
+
+    def test_discount_10():
+>       assert member_discount(10) == 10
+E       assert None == 10
+E        +  where None = member_discount(10)
+
+test_discount.py:8: AssertionError
+_____________________________________________________ test_free_hours_176 ______________________________________________________ 
+
+    def test_free_hours_176():
+>       assert parking_fee(2) == 0
+E       assert None == 0
+E        +  where None = parking_fee(2)
+
+test_parking.py:5: AssertionError
+_____________________________________________________ test_paid_hours_176 ______________________________________________________ 
+
+    def test_paid_hours_176():
+>       assert parking_fee(3) == 6
+E       assert None == 6
+E        +  where None = parking_fee(3)
+
+test_parking.py:8: AssertionError
+______________________________________________________ test_daily_cap_176 ______________________________________________________ 
+
+    def test_daily_cap_176():
+>       assert parking_fee(10) == 30
+E       assert None == 30
+E        +  where None = parking_fee(10)
+
+test_parking.py:11: AssertionError
+_____________________________________________________ test_vaild_code_176 ______________________________________________________ 
+
+    def test_vaild_code_176():
+>       assert is_valid_code("123456789") == True
+E       AssertionError: assert None == True
+E        +  where None = is_valid_code('123456789')
+
+test_parking.py:14: AssertionError
+______________________________________________________ test_invalid_code _______________________________________________________ 
+
+    def test_invalid_code():
+>       assert is_valid_code("123") == False
+E       AssertionError: assert None == False
+E        +  where None = is_valid_code('123')
+
+test_parking.py:17: AssertionError
+=================================================== short test summary info ==================================================== 
+FAILED test_discount.py::test_discount_5 - assert None == 0
+FAILED test_discount.py::test_discount_6 - assert None == 5
+FAILED test_discount.py::test_discount_10 - assert None == 10
+FAILED test_parking.py::test_free_hours_176 - assert None == 0
+FAILED test_parking.py::test_paid_hours_176 - assert None == 6
+FAILED test_parking.py::test_daily_cap_176 - assert None == 30
+FAILED test_parking.py::test_vaild_code_176 - AssertionError: assert None == True
+FAILED test_parking.py::test_invalid_code - AssertionError: assert None == False
+====================================================== 8 failed in 0.08s ======================================================= 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 8 items
+
+test_discount.py::test_discount_5 PASSED                                                                                  [ 12%] 
+test_discount.py::test_discount_6 PASSED                                                                                  [ 25%] 
+test_discount.py::test_discount_10 PASSED                                                                                 [ 37%] 
+test_parking.py::test_free_hours_176 PASSED                                                                               [ 50%] 
+test_parking.py::test_paid_hours_176 PASSED                                                                               [ 62%] 
+test_parking.py::test_daily_cap_176 PASSED                                                                                [ 75%] 
+test_parking.py::test_vaild_code_176 PASSED                                                                               [ 87%] 
+test_parking.py::test_invalid_code PASSED                                                                                 [100%] 
+
+====================================================== 8 passed in 0.04s ======================================================= 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git status
+On branch feature/176-tests
+Your branch is up to date with 'origin/feature/176-tests'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   README.md
+        modified:   __pycache__/parking.cpython-314.pyc
+        modified:   parking.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git add .
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git commit -m "Add project documentation"
+[feature/176-tests c560cae] Add project documentation
+ 3 files changed, 36 insertions(+), 18 deletions(-)
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git push
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (6/6), 1.50 KiB | 1.50 MiB/s, done.
+Total 6 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/ayda-es/aydaesfandiry-176.git
+   53e6c11..c560cae  feature/176-tests -> feature/176-tests
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git add docs/parking_flow.md
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git commit -m "Add parking flowchart"
+[feature/176-tests a9364ab] Add parking flowchart
+ 1 file changed, 13 insertions(+)
+ create mode 100644 docs/parking_flow.md
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 399 bytes | 399.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/ayda-es/aydaesfandiry-176.git
+   c560cae..a9364ab  feature/176-tests -> feature/176-tests
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git status
+On branch feature/176-tests
+Your branch is up to date with 'origin/feature/176-tests'.
+
+nothing to commit, working tree clean
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git add .
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git commit -m "Complete documentation"
+On branch feature/176-tests
+Your branch is up to date with 'origin/feature/176-tests'.
+
+nothing to commit, working tree clean
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git commit -m "Complete documentation"
+On branch feature/176-tests
+Your branch is up to date with 'origin/feature/176-tests'.
+
+nothing to commit, working tree clean
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git commit -m "complate documentation"
+On branch feature/176-tests
+Your branch is up to date with 'origin/feature/176-tests'.
+
+nothing to commit, working tree clean
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 8 items                                                                                                                
+
+test_discount.py::test_discount_5 FAILED                                                                                  [ 12%]
+test_discount.py::test_discount_6 PASSED                                                                                  [ 25%] 
+test_discount.py::test_discount_10 PASSED                                                                                 [ 37%] 
+test_parking.py::test_free_hours_176 PASSED                                                                               [ 50%] 
+test_parking.py::test_paid_hours_176 PASSED                                                                               [ 62%] 
+test_parking.py::test_daily_cap_176 PASSED                                                                                [ 75%]
+test_parking.py::test_valid_code_176 PASSED                                                                               [ 87%] 
+test_parking.py::test_invalid_code_176 PASSED                                                                             [100%] 
+
+=========================================================== FAILURES =========================================================== 
+_______________________________________________________ test_discount_5 ________________________________________________________ 
+
+    def test_discount_5():
+>       assert member_discount(5) == 0
+E       assert None == 0
+E        +  where None = member_discount(5)
+
+test_discount.py:4: AssertionError
+=================================================== short test summary info ==================================================== 
+FAILED test_discount.py::test_discount_5 - assert None == 0
+================================================= 1 failed, 7 passed in 0.08s ================================================== 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe 
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 8 items
+
+test_discount.py::test_discount_5 FAILED                                                                                  [ 12%]
+test_discount.py::test_discount_6 PASSED                                                                                  [ 25%] 
+test_discount.py::test_discount_10 PASSED                                                                                 [ 37%] 
+test_parking.py::test_free_hours_176 PASSED                                                                               [ 50%] 
+test_parking.py::test_paid_hours_176 PASSED                                                                               [ 62%] 
+test_parking.py::test_daily_cap_176 PASSED                                                                                [ 75%] 
+test_parking.py::test_valid_code_176 PASSED                                                                               [ 87%] 
+test_parking.py::test_invalid_code_176 PASSED                                                                             [100%] 
+
+=========================================================== FAILURES =========================================================== 
+_______________________________________________________ test_discount_5 ________________________________________________________ 
+
+    def test_discount_5():
+>       assert member_discount(5) == 0
+E       assert None == 0
+E        +  where None = member_discount(5)
+
+test_discount.py:4: AssertionError
+=================================================== short test summary info ==================================================== 
+FAILED test_discount.py::test_discount_5 - assert None == 0
+================================================= 1 failed, 7 passed in 0.07s ================================================== 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe 
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 8 items
+
+test_discount.py::test_discount_5 PASSED                                                                                  [ 12%] 
+test_discount.py::test_discount_6 PASSED                                                                                  [ 25%] 
+test_discount.py::test_discount_10 PASSED                                                                                 [ 37%] 
+test_parking.py::test_free_hours_176 PASSED                                                                               [ 50%] 
+test_parking.py::test_paid_hours_176 PASSED                                                                               [ 62%] 
+test_parking.py::test_daily_cap_176 PASSED                                                                                [ 75%] 
+test_parking.py::test_valid_code_176 PASSED                                                                               [ 87%] 
+test_parking.py::test_invalid_code_176 PASSED                                                                             [100%] 
+
+====================================================== 8 passed in 0.03s ======================================================= 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git status
+On branch feature/176-tests
+Your branch is up to date with 'origin/feature/176-tests'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   __pycache__/parking.cpython-314.pyc
+        modified:   __pycache__/test_parking.cpython-314-pytest-9.2.0.pyc
+        modified:   parking.py
+        modified:   test_parking.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git add .
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git commit -m "Fix tests and parking validation"
+[feature/176-tests 9b862a2] Fix tests and parking validation
+ 4 files changed, 15 insertions(+), 13 deletions(-)
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git push
+Enumerating objects: 13, done.
+Counting objects: 100% (13/13), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (7/7), 1.78 KiB | 1.78 MiB/s, done.
+Total 7 (delta 5), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (5/5), completed with 5 local objects.
+To https://github.com/ayda-es/aydaesfandiry-176.git
+   a9364ab..9b862a2  feature/176-tests -> feature/176-tests
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (feature/176-tests)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git pull origin main
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 898 bytes | 449.00 KiB/s, done.
+From https://github.com/ayda-es/aydaesfandiry-176
+ * branch            main       -> FETCH_HEAD
+   eedce1c..45fd211  main       -> origin/main
+Updating eedce1c..45fd211
+Fast-forward
+ README.md                                          |  20 +++++++++
+ __pycache__/parking.cpython-314.pyc                | Bin 0 -> 1710 bytes
+ .../test_discount.cpython-314-pytest-9.2.0.pyc     | Bin 0 -> 2894 bytes
+ .../test_parking.cpython-314-pytest-9.2.0.pyc      | Bin 0 -> 4661 bytes
+ docs/parking_flow.md                               |  13 ++++++
+ parking.py                                         |  45 +++++++++++++++++++++
+ test_discount.py                                   |   8 ++++
+ test_parking.py                                    |  21 ++++++++++
+ 8 files changed, 107 insertions(+)
+ create mode 100644 __pycache__/parking.cpython-314.pyc
+ create mode 100644 __pycache__/test_discount.cpython-314-pytest-9.2.0.pyc
+ create mode 100644 __pycache__/test_parking.cpython-314-pytest-9.2.0.pyc
+ create mode 100644 docs/parking_flow.md
+ create mode 100644 parking.py
+ create mode 100644 test_discount.py
+ create mode 100644 test_parking.py
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe 
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 8 items                                                                                                                
+
+test_discount.py::test_discount_5 PASSED                                                                                  [ 12%] 
+test_discount.py::test_discount_6 PASSED                                                                                  [ 25%] 
+test_discount.py::test_discount_10 PASSED                                                                                 [ 37%] 
+test_parking.py::test_free_hours_176 PASSED                                                                               [ 50%]
+test_parking.py::test_paid_hours_176 PASSED                                                                               [ 62%] 
+test_parking.py::test_daily_cap_176 PASSED                                                                                [ 75%] 
+test_parking.py::test_valid_code_176 PASSED                                                                               [ 87%] 
+test_parking.py::test_invalid_code_176 PASSED                                                                             [100%] 
+
+====================================================== 8 passed in 0.03s ======================================================= 
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   __pycache__/parking.cpython-314.pyc
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git rm -r --cached __pycache__
+rm '__pycache__/parking.cpython-314.pyc'
+rm '__pycache__/test_discount.cpython-314-pytest-9.2.0.pyc'
+rm '__pycache__/test_parking.cpython-314-pytest-9.2.0.pyc'
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git add .gitignore
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git commit -m "Ignore Python cache files"
+[main 6c98042] Ignore Python cache files
+ 4 files changed, 1 insertion(+)
+ create mode 100644 .gitignore
+ delete mode 100644 __pycache__/parking.cpython-314.pyc
+ delete mode 100644 __pycache__/test_discount.cpython-314-pytest-9.2.0.pyc
+ delete mode 100644 __pycache__/test_parking.cpython-314-pytest-9.2.0.pyc
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git push origin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 295 bytes | 295.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/ayda-es/aydaesfandiry-176.git
+   45fd211..6c98042  main -> main
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+S7-10@SITE7-10 UCRT64 ~/Desktop/aydaesfandiry-176 (main)
+$ pytest -v
+===================================================== test session starts ======================================================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\S7-10\AppData\Local\Programs\Python\Python314\python.exe 
+cachedir: .pytest_cache
+rootdir: C:\Users\S7-10\Desktop\aydaesfandiry-176
+collected 8 items
+
+test_discount.py::test_discount_5 PASSED                                                                                  [ 12%] 
+test_discount.py::test_discount_6 PASSED                                                                                  [ 25%] 
+test_discount.py::test_discount_10 PASSED                                                                                 [ 37%] 
+test_parking.py::test_free_hours_176 PASSED                                                                               [ 50%] 
+test_parking.py::test_paid_hours_176 PASSED                                                                               [ 62%] 
+test_parking.py::test_daily_cap_176 PASSED                                                                                [ 75%] 
+test_parking.py::test_valid_code_176 PASSED                                                                               [ 87%] 
+test_parking.py::test_invalid_code_176 PASSED                                                                             [100%] 
+
+====================================================== 8 passed in 0.03s ======================================================= 
